@@ -1,0 +1,2 @@
+# Runtime dependency for Bluetooth Low Energy communication.
+bleak>=3.0,<4.0
